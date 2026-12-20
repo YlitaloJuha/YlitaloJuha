@@ -4,6 +4,10 @@ I make software in Finland. Here's what I'm working on:
 
 <table>
   <tr>
+    <td width="112"><a href="https://github.com/YlitaloJuha/initd"><img src="images/initd.png" width="96" height="96" alt="initd"></a></td>
+    <td><b><a href="https://github.com/YlitaloJuha/initd">initd</a></b><br>A lightweight (text)editor for Mac and Windows. Work with Claude Code and Codex in the same chat and review changes beside your code. Free, MIT. <a href="https://ylitalojuha.github.io/initd/">Visit the site</a>.</td>
+  </tr>
+  <tr>
     <td width="112"><a href="https://github.com/YlitaloJuha/lanka"><img src="images/lanka.png" width="96" height="96" alt="Lanka"></a></td>
     <td><b><a href="https://github.com/YlitaloJuha/lanka">Lanka</a></b><br>Live, visual specs for software teams. Self-hosted canvases beside Git, with states, what changed and AI agents. Open source, Apache-2.0.</td>
   </tr>
