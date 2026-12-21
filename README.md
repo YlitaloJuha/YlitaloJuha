@@ -9,7 +9,7 @@ I make software in Finland. Here's what I'm working on:
   </tr>
   <tr>
     <td width="112"><a href="https://github.com/YlitaloJuha/lanka"><img src="images/lanka.png" width="96" height="96" alt="Lanka"></a></td>
-    <td><b><a href="https://github.com/YlitaloJuha/lanka">Lanka</a></b><br>Live, visual specs for software teams. Self-hosted canvases beside Git, with states, what changed and AI agents. Open source, Apache-2.0. <a href="https://ylitalojuha.github.io/lanka/">Visit the site</a>.</td>
+    <td><b><a href="https://github.com/YlitaloJuha/lanka">Lanka</a></b><br>Turn diagram steps into Kanban tasks on a shared Markdown canvas. Free, MIT. <a href="https://github.com/YlitaloJuha/lanka/releases/latest">Download for Mac or Windows</a>. <a href="https://ylitalojuha.github.io/lanka/">Visit the site</a>.</td>
   </tr>
   <tr>
     <td width="112"><a href="https://github.com/YlitaloJuha/turnipot"><img src="images/turnipot.png" width="96" height="96" alt="Turnipot"></a></td>
